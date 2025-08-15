@@ -1,0 +1,14 @@
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\NewSolution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\NewSolution.AssemblyInfoInputs.cache
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\NewSolution.AssemblyInfo.cs
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\NewSolution.csproj.CoreCompileInputs.cache
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\bin\Debug\net9.0\NewSolution.exe
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\bin\Debug\net9.0\NewSolution.deps.json
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\bin\Debug\net9.0\NewSolution.runtimeconfig.json
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\bin\Debug\net9.0\NewSolution.dll
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\bin\Debug\net9.0\NewSolution.pdb
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\NewSolution.dll
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\refint\NewSolution.dll
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\NewSolution.pdb
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\NewSolution.genruntimeconfig.cache
+C:\Users\imre.raudsepp\source\repos\IntervalOverlapSolver\NewSolution\obj\Debug\net9.0\ref\NewSolution.dll
